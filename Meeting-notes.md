@@ -7,4 +7,4 @@ Meeting Notes:
 
 [27-09-2017 6:30 PM](https://github.com/coderplex/OpenRank/wiki/Meeting-Notes-of-Meetup-on-27-09-2017-6:30-PM)(Physical Meetup)
 
-28-09-2017 8:00 PM (online meetup)
+[28-09-2017 8:00 PM](https://github.com/coderplex/OpenRank/wiki/Meeting-Notes-of-Meetup-on-28th-Sept-2017)(online meetup)
