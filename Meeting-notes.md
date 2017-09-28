@@ -1,0 +1,9 @@
+This page contains links to meetings notes:
+
+Every Wednesday We have a meetup, where we physically meet and discuss regarding this project.
+Every Day we have a daily sync up calls at 8:00 PM where we discuss out the task currently working on and it's statuses
+
+Meeting Notes:
+
+27-09-2017 6:30 PM (Physical Meetup)
+28-09-2017 8:00 PM (online meetup)
