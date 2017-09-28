@@ -6,4 +6,5 @@ Every Day we have a daily sync up calls at 8:00 PM where we discuss out the task
 Meeting Notes:
 
 [27-09-2017 6:30 PM](https://github.com/coderplex/OpenRank/wiki/Meeting-Notes-of-Meetup-on-27-09-2017-6:30-PM)(Physical Meetup)
+
 28-09-2017 8:00 PM (online meetup)
